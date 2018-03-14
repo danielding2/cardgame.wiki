@@ -1,5 +1,5 @@
 
 ***
-                                       ![cardgame logo](wiki/image/logo.png)
+![cardgame logo](wiki/image/logo.png)
 
 ***
