@@ -3,4 +3,4 @@
 ![cardgame logo](wiki/image/logo.png)
 
 ***
-## CardGame is a fun interactive game
+## Welcome! CardGame is a fun interactive game that let's many players play together!
