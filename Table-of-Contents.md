@@ -1,1 +1,1 @@
-[Home](https://github.com/danielding2/QuickSnap.git)
+[Game screens and flow](https://github.com/danielding2/cardgame/wiki/Game-screens-and-flow)
