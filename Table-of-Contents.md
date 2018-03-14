@@ -1,1 +1,1 @@
-[Game screens and flow](https://github.com/danielding2/cardgame/wiki/Game-screens-and-flow)
+[1.0 Overview of the gameplay](https://github.com/danielding2/cardgame/wiki/Overview-of-Gameplay)
