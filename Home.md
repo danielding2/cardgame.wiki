@@ -6,40 +6,28 @@
 ## CardGame is a fun luck based game that let's many players play together! The goal of this game is to see which player gets the highest combined card value!
 
 # Table of Contents
-[1.0 Team Details](https://github.com/danielding2/cardgame/wiki/1.0-Team-Details)
+[1.0 Team Details](https://github.com/danielding2/cardgame/wiki/1.0-Team-Details) - Members of the team.
 
-Members of the team.
-
-[2.0 Overview of Gameplay](https://github.com/danielding2/cardgame/wiki/2.0-Overview-of-Gameplay)
-
-A short description of the gameplay as well as its audio/visual style.
+[2.0 Overview of Gameplay](https://github.com/danielding2/cardgame/wiki/2.0-Overview-of-Gameplay) - A short description of the gameplay as well as its audio/visual style.
 
 
 
-[3.0 Game screens and flow](https://github.com/danielding2/cardgame/wiki/3.0-Game-screens-and-flow)
-
-The basic screens of the game.
+[3.0 Game screens and flow](https://github.com/danielding2/cardgame/wiki/3.0-Game-screens-and-flow) - The basic screens of the game.
 
 
 
 
-[4.0 User Interface](https://github.com/danielding2/cardgame/wiki/4.0-User-Interface)
-
-In-game screens and interactions.
+[4.0 User Interface](https://github.com/danielding2/cardgame/wiki/4.0-User-Interface) - In-game screens and interactions.
 
 
 
 
-[5.0 Gameplay](https://github.com/danielding2/cardgame/wiki/5.0-Gameplay)
-
-Mechanics and rules of game.
+[5.0 Gameplay](https://github.com/danielding2/cardgame/wiki/5.0-Gameplay) - Mechanics and rules of game.
 
 
 
 
-[6.0 Assets](https://github.com/danielding2/cardgame/wiki/6.0-Assets)
-
-List of assets.
+[6.0 Assets](https://github.com/danielding2/cardgame/wiki/6.0-Assets) - List of assets.
 
 ***
 
