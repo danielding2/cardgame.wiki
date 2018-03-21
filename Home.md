@@ -5,7 +5,7 @@
 # Welcome! 
 ## CardGame is a fun luck based game that let's many players play together! The goal of this game is to see which player gets the highest combined card value!
 
-## Table of Contents
+# Table of Contents
 [1.0 Team Details](https://github.com/danielding2/cardgame/wiki/1.0-Team-Details)
 
 Members of the team.
