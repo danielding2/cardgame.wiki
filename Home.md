@@ -32,7 +32,7 @@ CardGame is a fun luck based game that let's many players play together! The goa
 
 
 
-[8.0 Coding Standards](https://github.com/danielding2/cardgame/wiki/8.0-Coding-Standards) - Coding standards to be used.
+[8.0 Coding Standards](https://github.com/danielding2/cardgame/wiki/8.0-Coding-Standards) - Coding standards to be used by developers.
 
 ***
 
