@@ -32,7 +32,7 @@ CardGame is a fun luck based game that let's many players play together! The goa
 
 
 
-[7.0 Issues and Extension Ideas](https://github.com/danielding2/cardgame/wiki/7.0-Issues-and-Extension-Ideas) - Things to be added or improved.
+[7.0 Issues and Extension Ideas](https://github.com/danielding2/cardgame/wiki/7.0-Issues-and-Extension-Ideas) - Things/Functions to be added or improved.
 
 
 
