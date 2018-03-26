@@ -22,7 +22,7 @@ CardGame is a fun luck based game that let's many players play together! The goa
 
 
 
-[5.0 Gameplay](https://github.com/danielding2/cardgame/wiki/5.0-Gameplay) - Mechanics and rules of game.
+[5.0 Gameplay](https://github.com/danielding2/cardgame/wiki/5.0-Gameplay) - Mechanics and rules of the game.
 
 
 
