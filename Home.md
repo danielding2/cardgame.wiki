@@ -27,8 +27,12 @@ CardGame is a fun luck based game that let's many players play together! The goa
 
 
 
-[6.0 Files & Assets](https://github.com/danielding2/cardgame/wiki/6.0-Files-&-Assets) - List of files and assets.
+[6.0 Files & Assets](https://github.com/danielding2/cardgame/wiki/6.0-Files-&-Assets) - Lists of files and assets.
 
+
+
+
+[8.0 Coding Standards](https://github.com/danielding2/cardgame/wiki/8.0-Coding-Standards) - Coding standards to be used.
 
 ***
 
